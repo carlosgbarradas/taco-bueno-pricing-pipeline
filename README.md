@@ -30,13 +30,14 @@ The original CSV files are not included in this repository. Running the project 
 
 | File | What it does |
 |---|---|
-| `01_data_preparation.ipynb` | Loads the CSV files, prepares the data, and saves the clean table |
-| `02_data_quality_checks.ipynb` | Checks data quality and stops the pipeline if critical validations fail |
-| `02_stores_and_times.ipynb` | Explores sales by store and time |
-| `03_products_and_prices.ipynb` | Explores products and their prices |
-| `04_discounts_and_baskets.ipynb` | Analyzes discounts and the items purchased together |
-| `05_economia.ipynb` | Examines the business meaning of the data |
-| `jobs/taco_bueno_pipeline.yml` | Stores the Job configuration and task dependencies |
+| `src/transformations/silver/01_data_preparation.ipynb` | Loads the CSV files, prepares the data, and saves the clean table |
+| `src/transformations/silver/02_data_quality_checks.ipynb` | Checks data quality and stops the pipeline if critical validations fail |
+| `src/transformations/gold/02_stores_and_times.ipynb` | Explores sales by store and time |
+| `src/transformations/gold/03_products_and_prices.ipynb` | Explores products and their prices |
+| `src/transformations/gold/04_discounts_and_baskets.ipynb` | Analyzes discounts and the items purchased together |
+| `src/transformations/gold/05_economia.ipynb` | Examines the business meaning of the data |
+| `resources/jobs/taco_bueno_pipeline.yml` | Stores the Job configuration and task dependencies |
+| `resources/pipelines/` | No Lakeflow pipeline is used; see its README |
 
 ## How the Pipeline Works
 
@@ -95,7 +96,7 @@ In the reviewed quality report, **5,948,724 tickets** had validated net amounts 
 3. Update the input and output paths to match your Workspace.
 4. Make sure your account has permission to read the files, create or update the clean table, and save outputs.
 5. Create a Job using the tasks and dependencies described above.
-6. Use `jobs/taco_bueno_pipeline.yml` as a reference for the configuration.
+6. Use `resources/jobs/taco_bueno_pipeline.yml` as a reference for the configuration.
 7. Set dependent tasks to **All succeeded**.
 8. Run the Job and review the quality report and analysis results.
 
