@@ -133,3 +133,14 @@ This project helped us practice working with a large dataset, checking calculati
 We learned that getting a notebook to run is only one part of the work. We also need to understand what each row represents, avoid counting ticket totals multiple times, and explain the limitations of our results.
 
 Connecting the notebooks in a Job helped us bring the team's work together and made the execution process easier to follow.
+
+## Team
+Carlos García Barradas, Regina Tapia Vázquez, Salvador Gutiérrez Solorio, Alejandro Avante Escalona and Ricardo Martínez Sánchez — Tecnológico de Monterrey (Sun Holdings × Databricks × ITESM Cloud Data Challenge, Sept–Dec 2026).
+
+## Outcome
+The analysis became **Everyday Bueno**, our final proposal presented to Sun Holdings on December 9, 2026:
+- Taco Bueno's discounts lower the ticket (−28.8%) without growing the basket (−4.7% items), and they follow store and channel, not campaigns.
+- Proposal: always-on bundles, an "add one more" deal and one deal menu across channels.
+- A monthly scorecard (keep / adjust / retire) powered by this same Databricks Job, plus an 8-week randomized pilot.
+
+Our team received a **Certificate of Outstanding Participation**.
